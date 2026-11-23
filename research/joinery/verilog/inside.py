@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Inside the procedural half: which statement form is the grammar missing?
 
 `procedural.py` split `picorv32` by construct class and the two halves could

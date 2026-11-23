@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `joints query` - a `.scm` and a file in, the matches out.
 //!
 //! The door on `gloss`. Half of that package - read the notation, resolve every

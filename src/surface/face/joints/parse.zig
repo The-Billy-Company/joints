@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `joints parse` - a file in, a tree out.
 //!
 //! The verb the whole package is for. Prints the tree as an s-expression in

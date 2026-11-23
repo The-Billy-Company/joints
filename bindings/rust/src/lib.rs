@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Experimental, safe access to an already-built `libjnt`.
 //!
 //! A [`Bank`] owns a grammar artifact; a [`Parser`] borrows or owns its bank;

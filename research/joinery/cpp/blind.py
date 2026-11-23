@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Where is `damage` blind? One row per grammar, both columns beside each other.
 
 `damage` is joints's own words about its own forest; `square` is the only

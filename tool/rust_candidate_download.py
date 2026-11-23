@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Download one exact unpublished Joints draft asset using GET requests only."""
 from pathlib import Path
 import argparse

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! M1 - the terminal scanner: bytes in, tokens out.
 //!
 //! Every terminal a grammar declares is a regex (a literal is the degenerate

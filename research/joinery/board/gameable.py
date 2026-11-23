@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """P5 — is `damage` as corruptible as the `built` it is the complement of?
 
 Scores one grammar under a recovery policy, through `standing.py`'s own

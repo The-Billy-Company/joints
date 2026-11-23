@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What a grammar's external scanner would have produced, declared as data.
 //!
 //! tree-sitter lets a grammar name terminals no regex in the file can

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! State-directed token selection over irgx's anchored lexer slates.
 
 use crate::compiler::{Automaton, Lexis, Pattern};

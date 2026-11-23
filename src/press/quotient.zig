@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Which states no parse can tell apart, and the map that says so.
 //!
 //! LALR merges states that share an LR(0) kernel, and `press.zig` unfolds the

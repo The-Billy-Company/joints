@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Attribute picorv32.v's damage to named walls, one layer at a time.
 
 `ablate.py` asks *which single construct is the wall*. This asks the follow-up

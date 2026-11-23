@@ -1,0 +1,49 @@
+{
+  "exclude": [
+    {
+      "path": "test/migration/reference/**",
+      "reason": "Immutable historical migration reference sources are checked against provenance hashes."
+    },
+    {
+      "path": "tool/testdata/irgx-abi2-105.h",
+      "reason": "Frozen ABI reference snapshot used by compatibility tests.",
+      "sha256": "0909688d9a22c752483031c7781feb2965926eaf773b40d298ea9b39e7fbdf74"
+    },
+    {
+      "path": "research/joinery/corpus/**",
+      "reason": "Parser-input corpus: comments change source spans and measured grammar behavior."
+    },
+    {
+      "path": "research/joinery/*/witness/**",
+      "reason": "Exact witness inputs for grammar and parser experiments."
+    },
+    {
+      "path": "research/joinery/broken/**",
+      "reason": "Exact invalid parser input fixtures."
+    },
+    {
+      "path": "research/joinery/valid/**",
+      "reason": "Exact valid parser input fixtures."
+    },
+    {
+      "path": "research/joinery/order/**",
+      "reason": "Exact parser input fixtures for evaluation order."
+    },
+    {
+      "path": "research/joinery/parameter/**",
+      "reason": "Exact parameter grammar input fixtures."
+    },
+    {
+      "path": "research/joinery/semi/probe/**",
+      "reason": "Exact semicolon grammar probe inputs."
+    },
+    {
+      "path": "research/joinery/spans/**",
+      "reason": "Source span fixtures require stable byte positions."
+    },
+    {
+      "path": "research/joinery/specimen/**",
+      "reason": "Exact parser specimens used in grammar experiments."
+    }
+  ]
+}

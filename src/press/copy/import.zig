@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The tree-sitter front end: `grammar.json` in, grammar IR out.
 //!
 //! This is the whole go-to-market. Three hundred maintained grammars with their

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Independent regex semantics where the pinned parser oracle disagrees.
 #![forbid(unsafe_code)]
 

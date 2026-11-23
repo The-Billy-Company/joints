@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Build one pin with a capacity constant moved, and put the tree back.
 
 Ten agents share this working tree, so an arm that edits a constant has to hold

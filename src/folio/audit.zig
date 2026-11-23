@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What `open` checks after the layout adds up: that every number inside a
 //! section means something.
 //!

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Typed indexes keep grammar domains distinct without exposing their storage.
 
 macro_rules! id {

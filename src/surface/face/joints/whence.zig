@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The automaton read backwards: which states hold a reading, and whence a
 //! parse that is standing in one arrived.
 //!

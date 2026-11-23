@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Generic offside and quote/fence protocols selected by complete terminal cohorts.
 
 use super::{ScanHit, ScannerError, ScannerState, charge};

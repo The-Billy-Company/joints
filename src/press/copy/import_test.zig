@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The front door's tests: a `grammar.json` in, and what the IR has to say
 //! about it.
 //!

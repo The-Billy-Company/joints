@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What the leading run of a line came to - the one measurement every
 //! layout-sensitive grammar is built on.
 //!

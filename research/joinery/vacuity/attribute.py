@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """One isolation arm per seating, so a collateral claim is answered per lane.
 
 The union arm answers *did any of today's fourteen seatings reach a grammar

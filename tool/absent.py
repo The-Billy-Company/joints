@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What does the corpus not contain? Nothing in this tree could answer that.
 
 A correctness fix landed for Swift's `multiline_comment`. Before it, `/* c\\n d

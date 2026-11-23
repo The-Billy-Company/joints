@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Hold joints against the incumbent on the axes a byte comparison cannot see.
 
 `plumb.py` asks whether a `built` byte was built *right*, byte-indexed, against

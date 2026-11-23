@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What is still walling an ablated file: the gaps no root covers, in context."""
 import os
 import re

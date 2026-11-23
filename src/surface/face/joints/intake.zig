@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The one door every verb turns a path into a parser through.
 //!
 //! Five steps, in this order, and every verb here walks a prefix of them:

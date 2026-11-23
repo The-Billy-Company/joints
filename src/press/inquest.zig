@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Whose wall is this? The question asked of the table rather than of a person.
 //!
 //! A parse stops somewhere. Four subsystems could be why: the scanner had no

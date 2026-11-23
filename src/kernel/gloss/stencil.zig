@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The compiled query, as the bytes the folio carries and as the view a matcher
 //! reads them through.
 //!

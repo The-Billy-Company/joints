@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use super::*;
 
 fn frontier_order(tree: &TreeSnapshot) -> Vec<NodeId> {

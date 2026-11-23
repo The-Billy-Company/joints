@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """A board arm that reads zero has not said the row does nothing. Ask a second tier.
 
 `vacuity`'s fourteen single-row arms and five pair arms all read the **corpus

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The two walls that are actually worth bytes on picorv32.v, priced.
 
 Isolating the big `always` blocks *wrapped in a bare module* - rather than

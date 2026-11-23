@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The two claims grain makes, held to real bytes.
 //!
 //! Claim one: a measurement taken with a ruling equals the measurement taken

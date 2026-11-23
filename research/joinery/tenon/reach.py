@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """GAP or CONFLICT — asked of the vendored grammar, with no parse and no oracle.
 
 The verilog lane's closure (`research/joinery/verilog/reach.py`) sorts a **wall**

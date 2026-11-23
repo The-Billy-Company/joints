@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is a "grammar gap" a gap? Ask the only party that reads the same file.
 
 `research/joinery/owners/GAPS.md` says of eighteen walls that **no derivation

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! M3, the spine: the monoid-annotated balanced tree every other monoid binds
 //! to.
 //!

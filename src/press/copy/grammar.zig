@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The grammar IR — what every front end lowers to, and the only thing the LR
 //! builder reads.
 //!

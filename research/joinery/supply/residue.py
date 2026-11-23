@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Of the refusals a second move was built for, which ones does it still decline?
 
 `../scars/` priced the gap this lane was sent to close: **twelve grammars where

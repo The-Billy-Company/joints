@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Two monoids to prove the spine against, neither of them the joint.
 //!
 //! That is on purpose. The joint needs a grammar, an automaton, and three

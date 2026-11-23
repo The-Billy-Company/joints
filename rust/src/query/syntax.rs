@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A bounded reader for tree-sitter query notation. Predicates belong to the
 //! surrounding top-level pattern regardless of where their parentheses appear.
 

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Load and type libjnt lazily; importing joints needs no native library."""
 
 from __future__ import annotations

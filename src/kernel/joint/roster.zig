@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A hash-consed set of automaton states — the guard on a stack effect.
 //!
 //! A segment that pops through its own base cannot know which state it

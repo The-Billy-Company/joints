@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which *external* is standing in the way of each `none` refusal?
 
 `../supply/residue.py` split the 1,289 unsupplied refusals into 960 honest

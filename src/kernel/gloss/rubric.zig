@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The reader: `.scm` bytes in, one query's patterns out, and nothing about
 //! any grammar.
 //!

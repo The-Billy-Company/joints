@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Running a pressed query against a tree: the half of the lane that needs one.
 //!
 //! `gloss.zig` is the compiler and touches no tree at all, which is why it could

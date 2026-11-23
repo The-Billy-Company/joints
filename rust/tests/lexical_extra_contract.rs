@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Non-SYMBOL extras use the native separate-read lexical contract.
 //! TS0.26.11's prefix-separator closure can widen a colliding structural token;
 //! that inherited difference is pinned explicitly below, not normalized away.

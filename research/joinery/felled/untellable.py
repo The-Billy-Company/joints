@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Does the `fell` regression concentrate on supplies with an untellable rival?
 
 The residue-closure lane found clause 3's predicate weaker than the clause: a

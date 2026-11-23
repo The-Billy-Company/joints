@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Resolve immutable public artifact identities and publish a verified crate."""
 
 import hashlib

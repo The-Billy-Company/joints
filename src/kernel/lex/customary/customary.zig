@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A scanner, as data.
 //!
 //! tree-sitter's answer to "this terminal needs memory" is a C function the

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Whose defect is each wall - the grammar's, ours, or a scanner we don't run?
 
 `research/joinery/verilog/reach.py` answered that for six walls on one grammar

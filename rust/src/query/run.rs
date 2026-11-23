@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Continuations keep a child's alternatives alive until its parent's remaining
 //! siblings hold. Repeated positions commit their first complete greedy run.
 

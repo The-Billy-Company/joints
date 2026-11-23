@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Adverse controls for authenticated artifact bytes and source closure."""
 
 import io

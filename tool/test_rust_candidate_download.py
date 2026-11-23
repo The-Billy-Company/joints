@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Offline controls for exact GET-only draft candidate transport."""
 from pathlib import Path
 import contextlib

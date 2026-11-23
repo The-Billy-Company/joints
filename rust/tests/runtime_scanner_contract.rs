@@ -1,4 +1,5 @@
 #![forbid(unsafe_code)]
+// Copyright (c) 2026 The Billy Company
 
 use joints_engine::{CompiledGrammar, Node};
 use serde_json::json;

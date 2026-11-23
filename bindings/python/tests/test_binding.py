@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Exercise the real shared library, including refusal and handle lifetimes."""
 
 from pathlib import Path

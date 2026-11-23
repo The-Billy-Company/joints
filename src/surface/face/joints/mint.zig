@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `joints mint` - press a grammar into a folio, and read one back.
 //!
 //! Minting is the act the vocabulary already had a word for, and it keeps the

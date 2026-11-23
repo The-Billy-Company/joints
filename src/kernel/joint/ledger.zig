@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What a run assumed about the stack it could not see — one claim per symbol it
 //! popped from below its own base, read bottom-to-top so the deepest claim is the
 //! bottom and the base is just past the top.

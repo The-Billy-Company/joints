@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Build and attest the exact official Python on the macOS 14 ARM64 CI floor.
 
 This stdlib-only helper also runs under the runner's bootstrap Python. It does

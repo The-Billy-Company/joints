@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What a capacity costs: wall-clock and peak memory, per pin, over the corpus.
 
 A cap exists to bound work, so an arm that buys bytes is only half an answer.

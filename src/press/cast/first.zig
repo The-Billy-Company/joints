@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Nullability and FIRST, over the whole symbol space.
 //!
 //! Two facts, one fixpoint, because they are the same fixpoint: a production

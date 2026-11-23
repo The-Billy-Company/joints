@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Immutable parser rows, published once and shared by every worker.
 //!
 //! Construction keeps its mutable maps. Publication and artifact decoding own

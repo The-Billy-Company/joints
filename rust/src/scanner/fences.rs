@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The supported external delimiter protocols, bound by complete symbol cohorts.
 //! Python quote/layout memory lives in `cohort`; these protocols cover Rust raw
 //! strings, Ruby's six literal openers, and quoted nonexpanding shell heredocs.

@@ -1,3 +1,4 @@
+; Copyright (c) 2026 The Billy Company
 ((_ text: "func" @child) @parent)
 ((_ interpolation: "func" @child) @parent)
 ((_ type: "func" @child) @parent)

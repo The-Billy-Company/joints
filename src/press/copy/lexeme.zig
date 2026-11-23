@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Rendering a tree-sitter token rule down to one regex.
 //!
 //! `token(seq('//', /.*/))` is a *lexical* expression: it never reaches the

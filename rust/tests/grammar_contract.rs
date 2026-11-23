@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Small authored grammars pin semantics the JSON-only golden cannot exercise.
 
 #![forbid(unsafe_code)]

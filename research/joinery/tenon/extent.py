@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """How much of `rack`'s crooked is a WRONG PARENT, and how much a wrong SPAN.
 
 `rack`'s spine rung is `(name, named, start, end)`, and two rungs that differ in

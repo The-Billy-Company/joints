@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Cursor — what the neighbourhood accessors cost, against the walks they were.
 //!
 //! Every accessor `Quire` grew this wave existed already as a private helper in

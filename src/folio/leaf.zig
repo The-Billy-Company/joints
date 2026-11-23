@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What a folio is made of, as bytes: the magic, the version, the section kinds,
 //! and the fixed-width record behind each one.
 //!

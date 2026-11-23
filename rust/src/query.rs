@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Grammar-bound structural queries. Compilation proves names and predicate shapes;
 //! execution borrows the immutable tree and never detaches captures from its source.
 

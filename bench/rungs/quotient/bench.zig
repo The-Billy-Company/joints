@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Quotient — three Myhill–Nerode questions asked of one pressed grammar, and
 //! the honest answer to each.
 //!

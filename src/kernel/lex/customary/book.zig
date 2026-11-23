@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A customary as bytes: the pressed program, and the reader that proves one.
 //!
 //! The claim this whole area rests on is that a scanner can be **data**, and

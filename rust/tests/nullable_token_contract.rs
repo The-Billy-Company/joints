@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Required ordinary empty tokens are real shifts, not repairs or scanner answers.
 #![forbid(unsafe_code)]
 

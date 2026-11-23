@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What do the two parsers do with a file that is broken?
 
 Every file in the corpus is valid. Every held-out file is valid. This is an

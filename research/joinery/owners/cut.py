@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is this wall a construct the parser cannot read, or the peel's own scissors?
 
 `owners.py` labels a wall `stranded` when the state holds a completed item: a

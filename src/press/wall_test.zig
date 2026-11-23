@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Ask the table what it decided at one symbol, across the whole automaton.
 //!
 //! A wall verdict names the state the parse died in, and `joints state` will

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Per-row A/B for the bracket seat, over every grammar with a real source.
 
 Two arms, one tree: the control deletes the two-row `.brackets` data field from

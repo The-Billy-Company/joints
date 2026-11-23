@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The joints CLI.
 //!
 //! Eight verbs, in two groups. Four look at the machinery: `grammar` imports a

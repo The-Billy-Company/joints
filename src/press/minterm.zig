@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The parse table's alphabet, cut down to the columns anything can tell apart.
 //!
 //! **Where this is not.** The obvious reading of "minterm alphabet for the

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What a query can reach from a node, and whether it reaches the same thing
 //! tree-sitter reaches.
 //!

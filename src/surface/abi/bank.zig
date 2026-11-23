@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The bodies behind `libjnt`'s exports: open a bank of languages, lend a
 //! parser out of it, hand trees back.
 //!

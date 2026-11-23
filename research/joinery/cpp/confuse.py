@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What is C++ building where tree-sitter builds something else?
 
 Read-only. It touches no parser source and writes nothing outside stdout; it

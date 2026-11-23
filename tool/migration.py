@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Freeze portable Zig migration evidence; verify bytes and replay every case.
 
     python3 tool/migration.py freeze --build --core

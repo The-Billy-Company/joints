@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The settled tree against the live one, node by node.
 //!
 //! There is exactly one thing this file has to prove and it is not subtle: for

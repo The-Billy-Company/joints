@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A closed, validated scanner instruction set compiled from the checked-in books.
 
 use super::{ScannerError, probe::Probe};

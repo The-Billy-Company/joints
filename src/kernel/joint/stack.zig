@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A persistent, hash-consed stack of grammar symbols.
 //!
 //! An LR stack is a path in the goto automaton, so it can be written as the

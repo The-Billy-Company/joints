@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The five predictions in `PREDICTION-1-order.md`, measured.
 
 Reads the board through `standing.py`'s own helpers, so nothing here can

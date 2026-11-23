@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! M2, the joint: the door to the stack-effect monoid.
 //!
 //! Six files implement it and `README.md` says what each one is. This file says

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Bytes under a root is not the same question as bytes under a TREE.
 
 `reach` was a watermark: the largest end offset any root reached, so a parse

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The offside rule: a stack of columns, and the three tokens it emits.
 //!
 //! Landin's name for it, and Python's whole block structure. A line's leading

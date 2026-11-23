@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """The native build may not launder a stale archive into a successful Cargo run."""
 import subprocess
 from contextlib import nullcontext, contextmanager, ExitStack

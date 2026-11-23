@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The lines of the page, ruled once and kept across edits.
 //!
 //! A ruling is one record per line: where the line starts, where its leading

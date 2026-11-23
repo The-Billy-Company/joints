@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Delimited spans: read an opener, remember what closes it, hunt the match.
 //!
 //! The second thing an external scanner is for, and the one that repeats

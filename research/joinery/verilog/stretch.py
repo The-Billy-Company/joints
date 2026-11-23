@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is a large `built` a tree, or one root stretched over a hole?
 
 `built` is bytes under a top-level root that has **at least one child**. It says

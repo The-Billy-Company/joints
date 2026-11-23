@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Tests for the tree a parse yields.
 //!
 //! Every expected s-expression here was derived by hand from the grammar and

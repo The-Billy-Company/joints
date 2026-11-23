@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The artifact against the IR, field by field, by reflection.
 //!
 //! `press` computes an IR, `folio` writes it, `folio.bind` reads it back - and

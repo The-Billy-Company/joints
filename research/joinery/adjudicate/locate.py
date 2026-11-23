@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Where in the file is a gap wall, and what construct is standing there?
 
 `GAPS.md` names each wall as `<terminal> in state <n>` and prices it, but the

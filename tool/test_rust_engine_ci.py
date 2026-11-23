@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Offline source-CI admission controls; no builds, downloads or native calls."""
 import platform
 from pathlib import Path

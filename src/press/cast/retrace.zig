@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Walking the automaton backwards: which states could have been on the stack
 //! before this one.
 //!

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The slate, already determinized: a compiled `Munch` as a block of bytes.
 //!
 //! Determinizing a slate is the whole of startup. A folio maps and binds in

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Checked opaque native C static-archive packaging derivatives.
 
 The input archive remains immutable. Only approved compiler-only LLVM metadata

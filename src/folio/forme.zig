@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Locking the table up: a dense parse table in, one copy of each distinct
 //! thing in it out.
 //!

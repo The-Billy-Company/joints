@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Exercise the public process boundary, including evidence and failure exits.
 #![forbid(unsafe_code)]
 

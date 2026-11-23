@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What a rule asks before it answers: the tests, and the values they compare.
 //!
 //! Every test is total - it holds or it does not, it cannot fail - which is the

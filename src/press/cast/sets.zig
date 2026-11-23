@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A flat matrix of equal-width bit sets.
 //!
 //! LALR construction carries one terminal set per nonterminal transition and

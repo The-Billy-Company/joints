@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Differential controls for the private fixed-overlay/lazy-pending trial.
 use super::*;
 use std::collections::VecDeque;

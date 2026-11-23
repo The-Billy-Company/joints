@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The 943 bytes the finding lane declined to check, checked.
 
 `judge.py` re-priced verilog's `veiled` population by innermost cover and freed

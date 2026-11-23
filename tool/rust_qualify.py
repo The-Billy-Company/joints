@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Record fresh host Rust workspace qualification without changing old evidence.
 
 First create a checked native context with tool/rust.py. Then run, for example:

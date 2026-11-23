@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Minimal pairs for C++'s call-versus-declaration reading. Read-only.
 
 `ledger.cpp` answers "what is wrong" and cannot answer "what is the *smallest*

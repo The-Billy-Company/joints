@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is `picorv32`'s wall a line in its body, or its own header?
 
 `core.py` walked the main module for 61 rounds and `built` went **down** every

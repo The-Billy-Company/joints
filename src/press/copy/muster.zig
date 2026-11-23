@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The roll call: every symbol the grammar has, named and numbered, before any
 //! one body is lowered.
 //!

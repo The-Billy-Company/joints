@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Parser-commanded Haskell layout. A session owns its typed context stack;
 //! commands are emitted only under actual admissions and explicit warrants.
 

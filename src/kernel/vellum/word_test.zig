@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The laws under the second monoid, proved rather than asserted.
 //!
 //! `spine.Excess` is the whole of M3 - every navigation op in the sheet is a

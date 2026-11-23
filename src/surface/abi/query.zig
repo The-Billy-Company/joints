@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Compile and run the existing gloss engine through libjnt. A query owns its
 //! grammar index and compiled program; results own their match/capture arrays.
 //! Node refs remain views into the tree that was queried, so free results before

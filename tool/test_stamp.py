@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Structured parse confidence belongs to the same owner as text verdicts."""
 
 from __future__ import annotations

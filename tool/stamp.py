@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What tree produced this number.
 
 Four lanes edit this repo at once, so every measurement is a claim about a tree

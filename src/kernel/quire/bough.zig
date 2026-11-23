@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The parse stack: what a symbol standing on it holds, and how a stretch of it
 //! is kept so a later parse can start in the middle of a file.
 //!

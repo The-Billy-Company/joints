@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The lexicon block against the automaton it was written from, field by field,
 //! by reflection.
 //!

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Attach verified original-tag assets and publish their curated GitHub notes."""
 
 import argparse

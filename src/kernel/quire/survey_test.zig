@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The negative control for `Quire.survey` - proof it can still say no.
 //!
 //! `survey` is the only instrument in this project that can see the SHAPE of a

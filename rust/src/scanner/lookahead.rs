@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Stateless external protocols whose lookahead extends beyond their token.
 //! Cohorts identify conventions; parse admissions supply each decision's gates.
 

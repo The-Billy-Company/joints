@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! JSX text from the pinned TypeScript external scanner's complete protocol.
 //! Text has no mutable carry; actual parser permissions select each read.
 

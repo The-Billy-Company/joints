@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Where the main module's 49,446 bytes actually sit - measured, not ablated.
 
 `lvalue.py` ended a two-hour chase with a **near-miss**: the wall it isolated is

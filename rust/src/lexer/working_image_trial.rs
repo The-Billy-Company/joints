@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Private working-tier falsifier. Never compiled without both test and trial feature.
 //! Observer/output storage is diagnostic work outside parser/image accounting.
 use super::*;

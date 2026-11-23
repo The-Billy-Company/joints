@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The query front end: a `.scm` file in, a program in the folio out.
 //!
 //! tree-sitter ships a query as source and re-parses it in every process that

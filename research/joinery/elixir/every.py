@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The same-name split, taken over EVERY run instead of the widest ones.
 
 `rack.py show` prints `widest(runs, top)` - the `top` widest runs of each kind.

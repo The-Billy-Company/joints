@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The goto automaton read backwards: what could have preceded this?
 //!
 //! A segment of a parse knows the state it started in and every symbol it has

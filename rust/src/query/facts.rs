@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Relations that query syntax asks of a grammar, including hidden splices.
 
 use std::collections::{BTreeMap, BTreeSet};

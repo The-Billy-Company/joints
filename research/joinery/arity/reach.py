@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """A wide cell only pays if a parse can stand in it, and then only if it can win.
 
 `arity.py` counts how many readings a contested cell drops. That count is the

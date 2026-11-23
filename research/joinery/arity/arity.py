@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """How wide is a contested cell, really.
 
 A contested cell used to name one loser. It now names all of them, and this

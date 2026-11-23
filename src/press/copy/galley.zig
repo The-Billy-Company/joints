@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The standing type of an import: the state a grammar accumulates as it is
 //! read, and the narrowing that reads it.
 //!

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What does one keystroke cost, and does it depend on where in the file it is?
 
 `bench.py` asks what a whole parse costs against tree-sitter's. This asks the

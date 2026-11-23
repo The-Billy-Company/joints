@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The pinned working grammar has thirteen independent call/type choices here.
 //! Their late selector must remain available until the closing argument lists.
 #![forbid(unsafe_code)]

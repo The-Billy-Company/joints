@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which of a grammar's declared externals does anything in this tree exercise?
 
 Nobody could answer that until now, and the cost of not being able to was named

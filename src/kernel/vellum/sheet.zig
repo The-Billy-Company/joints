@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The sheet: a quire settled into parentheses.
 //!
 //! A tree written depth-first as `(` and `)` is 2n bits, and every question

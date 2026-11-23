@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Pinned source transport uses real TLS and HTTP refusals at its network seam."""
 
 from __future__ import annotations

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Was the stack a supply stood on founded by the author, or by the last mend?
 
 `../supply/RESULT-1-insert.md` reports the same rule as a pure reclassification

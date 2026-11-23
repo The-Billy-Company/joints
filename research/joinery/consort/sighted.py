@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Re-take the whole ablation family with an oracle seated in every arm.
 
 `vacuity/RESULT-2-arms.md` (fourteen single-row arms), `RESULT-5-pairs.md` (five

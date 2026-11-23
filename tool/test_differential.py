@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Keep the independent oracle's field recovery tied to actual node identity."""
 
 import json

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Byte-oriented scanner probes. Ordinary tokens keep the linear DFA backend.
 
 use std::ops::Range;

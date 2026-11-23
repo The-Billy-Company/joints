@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The grammar's string payloads as one automaton, and an honest account of
 //! whether that was worth doing.
 //!

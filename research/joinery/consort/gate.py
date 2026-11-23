@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is a pair's residual a property of the two rows, or of the file they were priced on?
 
 `vacuity/attribute.py pairs` prices a pair over the corpus board: one fixture

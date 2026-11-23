@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Run rung 1 over the whole corpus and hold it to what the dossier claims.
 
 `research/joinery/TESTING.md` says three things a run can be checked against,

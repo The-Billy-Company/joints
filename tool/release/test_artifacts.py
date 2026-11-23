@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Adverse controls for archive boundaries and immutable registry identities."""
 
 import hashlib

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Every row with orphan bytes, and the wall its parse actually stopped on.
 
 `orphan` is downstream of a mend and a mend is downstream of a wall, so the

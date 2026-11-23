@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Where a parse may legitimately split, read off a finished verdict.
 //!
 //! Apart from `settle` because it is not part of settling. Every other file in

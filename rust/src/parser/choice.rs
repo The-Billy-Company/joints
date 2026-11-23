@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A declared ambiguity has no preferred alternative. Compare its concrete
 //! authored derivations only after dynamic and inferred preferences agree.
 //! Generated helpers are transparent. A hidden unit is transparent only in a

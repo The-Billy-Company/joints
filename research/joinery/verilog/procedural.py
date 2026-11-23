@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """`picorv32` is not walled at a line. Is it walled at a *kind* of line?
 
 Two readings are already dead. `core.py` killed "one bad line": 61 rounds of

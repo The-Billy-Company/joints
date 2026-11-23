@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Build a binary somewhere only you know about, and record which tree it is.
 
 Ten agents share one `zig-out`. That is a race nobody notices losing: a sibling

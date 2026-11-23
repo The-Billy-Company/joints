@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Hold joints's tree against the tree tree-sitter actually builds.
 
 Node names are the whole compatibility surface: every `highlights.scm` and every

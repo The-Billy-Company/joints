@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Offline controls for publishing identities and immutable release recovery."""
 
 import base64

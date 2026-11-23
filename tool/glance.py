@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Does joints's query answer tree-sitter's?
 
 `gloss` could compile a `.scm` for months before it could run one, so the

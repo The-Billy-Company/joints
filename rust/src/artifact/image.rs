@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! One conservative account for an artifact operation, including every member.
 //! Reader work and image work meet only at ImageSession's checked bridge.
 use super::{ArtifactError, ArtifactLimits, Reader};

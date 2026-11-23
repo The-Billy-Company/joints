@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Form a fresh nonpublishable delivery bundle from a workspace qualification.
 
 The original release static archive is retained under proof/. Only the bundle

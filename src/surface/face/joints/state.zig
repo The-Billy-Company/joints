@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! One LR state, whole: what it has read, and what it will do with every
 //! terminal.
 //!

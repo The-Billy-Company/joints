@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Performance comparisons must reject semantic drift and incomplete coverage."""
 import copy
 import unittest

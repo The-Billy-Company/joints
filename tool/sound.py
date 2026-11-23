@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Is the forest a TREE - over the whole corpus, and without asking an oracle.
 
 Every byte column on `standing.py`'s board is a union over spans, and a union

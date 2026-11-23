@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! vellum — the quire settled.
 //!
 //! A quire is the loose gathering of leaves before it is bound; vellum is what

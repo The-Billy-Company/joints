@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A mapped folio, wearing the three types a parse takes.
 //!
 //! `quire.Gather` asks for a `Grammar`, a `Collection` and a `Tables`, and it is

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Rust's numeric/doc-token protocol, recognized by its complete external roster.
 //! Existing bounded strings/comments and raw-fence memory remain separate hands.
 //! The error sentinel is a control that declines native scanning, never a token.

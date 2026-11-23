@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The weave: a file held open, with its spine and its tree both maintained.
 //!
 //! The spine holds effects and the quire holds nodes, and until something owns

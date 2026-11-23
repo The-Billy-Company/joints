@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Independent pre-optimization construction oracles.
 
 use super::*;

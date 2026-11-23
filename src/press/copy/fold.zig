@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Folding a nonterminal into the productions that use it.
 //!
 //! Tree-sitter grammars carry an `inline` list, and it is not a hint. Those

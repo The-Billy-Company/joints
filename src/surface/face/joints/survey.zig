@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Rung one: do joints converge?
 //!
 //! The whole design is a bet that a segment of a real file, run from every

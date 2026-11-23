@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Rungs 2 and 3: read against fold, by precedence and then by associativity.
 //!
 //! The rung that decides most cells, and the only one whose input is a *poll*

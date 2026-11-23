@@ -442,10 +442,22 @@ jobs:
 
   # `always()` makes a failed or skipped prerequisite produce a failed verdict,
   # rather than a missing check that a release poll could mistake for a queue.
+  copyright:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test the copyright checker
+        run: python3 -m unittest discover -s tools/copyright -p 'test_*.py'
+      - name: Check source copyright headers
+        run: python3 tools/copyright/check.py --root .
+
   release-ready:
     name: release-ready
     if: always()
-    needs: [grammars, record, press, topology, typing, release-contract, package-checks]
+    needs: [copyright, grammars, record, press, topology, typing, release-contract, package-checks]
     runs-on: ubuntu-24.04
     steps:
       - name: Every required job succeeded on this commit

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Prove PyPI accepts this tag's publishing identity without uploading a file.
 
 Run only after the tag's artifact and CI gates and crates.io authentication

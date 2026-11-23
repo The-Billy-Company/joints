@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Grain — is one pass over the raw material cheaper than the walk it replaces?
 //!
 //! Three arms, and the third is the only one that needs an index:

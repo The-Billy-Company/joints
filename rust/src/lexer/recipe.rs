@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! One authoritative source recipe for source construction and checked images.
 use super::{
     Automaton, Entry, LexError, Lexer, LexerLimits, Lexis, Munch, Pattern, ScannerProgram,

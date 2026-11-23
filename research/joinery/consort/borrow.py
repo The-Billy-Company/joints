@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Where a negative `crooked` comes from: `soft` draws from a kind it cannot spend.
 
 One arm on this disk printed `crooked = -335` and another printed

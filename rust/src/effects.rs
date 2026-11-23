@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Guarded stack effects behind one store-owned interning boundary.
 //!
 //! A run describes what it removed below its entry stack and what it pushed.

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Tests for the terminal scanner (`scanner.zig`).
 //!
 //! Every case drives a real `grammar.json` through the real importer, because

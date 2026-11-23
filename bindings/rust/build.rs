@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Resolve an already-built native library without running a foreign build.
 
 use std::env;

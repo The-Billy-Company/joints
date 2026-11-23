@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Length-preserving ablations of one source file, scored on standing's own row.
 
 The control `standing.py`'s docstring already uses - blank a construct to

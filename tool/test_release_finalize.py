@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Offline controls for immutable release assets and finalization order."""
 
 import argparse

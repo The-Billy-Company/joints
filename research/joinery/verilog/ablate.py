@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Length-preserving ablations of `picorv32.v`, scored on the board's own row.
 
 The method `research/joinery/orphan/ablate.py` earned on kotlin, pointed at the

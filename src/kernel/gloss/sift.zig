@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The predicate policy, and the four filters we run ourselves.
 //!
 //! **The policy, because the vocabulary is not closed and pretending otherwise

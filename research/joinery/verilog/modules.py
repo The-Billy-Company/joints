@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Parse each of picorv32.v's modules on its own, and see which ones stand.
 
 The warm climb (`climb.py`) says the file has no single blocking wall: 120

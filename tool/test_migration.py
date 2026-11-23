@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Anti-vacuity controls for frozen migration evidence; no native build needed."""
 
 import argparse

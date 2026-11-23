@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use super::*;
 
 const GRAMMAR: &[u8] = br#"{"name":"rollback","rules":{"doc":{"type":"CHOICE","members":[{"type":"SEQ","members":[{"type":"STRING","value":"x"},{"type":"STRING","value":"y"}]},{"type":"SEQ","members":[{"type":"STRING","value":"x"},{"type":"STRING","value":"z"}]}]}},"extras":[]}"#;

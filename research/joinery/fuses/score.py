@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Per-grammar `square` across a set of `rack.py run --json` boards.
 
 `square` is the only column here that is agreement with a second parser, so it

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `joints lex` - tokenize a file with a grammar's scanner and nothing else.
 //!
 //! The verb exists to make one thing visible, so it deliberately does the wrong

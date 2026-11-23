@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Dependency-complete suffix memoization of permission proofs, never scanner answers.
 use super::*;
 

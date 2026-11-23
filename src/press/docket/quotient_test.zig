@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The relation, checked against the table it claims to describe.
 //!
 //! One of these tests matters more than the rest. `merged states are

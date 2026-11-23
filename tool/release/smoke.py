@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Exercise an installed binding with the exact release native library."""
 
 import ctypes

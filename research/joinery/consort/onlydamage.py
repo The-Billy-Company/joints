@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which published conclusions on this tree were taken on `damage` alone.
 
 `RESULT-5-blindness.md` labelled the ablation family: 28 of the 33 boards on

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Our repair surface against tree-sitter's, over the same thirty files.
 
 tree-sitter has published a repair surface since before this project existed,

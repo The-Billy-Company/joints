@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Independently checked tree-sitter 0.26.11 alias/hidden-token distinctions.
 #![forbid(unsafe_code)]
 

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Repeatable public-API workloads. Run an optimized build; timings include drop.
 #![forbid(unsafe_code)]
 

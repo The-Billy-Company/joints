@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What does joints cost, against what tree-sitter costs for the same job?
 
 `differential.py` asks whether the tree is right. This asks whether the rest of

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! ABI 2. Opaque addresses are registry keys and are never dereferenced.
 //! Foreign buffers obey jnt.h. Panics are caught; allocator aborts cannot be
 //! caught, so process-wide OOM is not promised to return JNT_NOMEM.

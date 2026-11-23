@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Does every hand-kept roster still describe the tree it was written against?
 
 Two rosters in this package are lists of `@import` lines somebody maintains by

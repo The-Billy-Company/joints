@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The one writer of a book: a customary as somebody wrote it, pressed into the
 //! bytes `book.zig` proves and `engine.zig` runs.
 //!

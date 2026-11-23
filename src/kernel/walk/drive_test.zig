@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What `drive.zig` claims, checked against a grammar built for the claim.
 //!
 //! Lexing from the parse state is not an optimization here, it is the whole

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Were these two numbers taken against the same world?
 
 Five instruments in this tree have now produced a comparison whose two arms were

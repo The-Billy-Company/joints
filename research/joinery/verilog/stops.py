@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Every mend site the parse made, grouped by the wall that caused it.
 
 `--scars` prints one line per repair - the byte range walked past, the terminal

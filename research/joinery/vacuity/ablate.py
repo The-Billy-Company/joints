@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Build the union isolation arm: today's `troupes` roster with the rows seated
 today deleted and every seam, walk, dialect and vein left in.
 

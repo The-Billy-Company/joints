@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Does this exported function already have an owner, under another name?
 
 `tool/sole.py` polices second copies of *rules* across `tool/*.py` and says so on

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is there exactly one of each rule, still?
 
 Six second copies were found here by hand, and five of them were live defects.

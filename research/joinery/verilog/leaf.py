@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The leaf gap: bytes a real SystemVerilog lexer names and we stand nothing on.
 
 `judge.py --coverage` prints the headline — joints leafs ~59% of the bytes

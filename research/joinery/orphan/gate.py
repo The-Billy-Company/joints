@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is `orphan` a measurement, or a one-bit gate wearing a byte count?
 
 For all thirty: the mend count the binary reports on stderr, the orphan bytes

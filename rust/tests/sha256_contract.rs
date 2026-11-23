@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Independent SHA-256 byte contracts, separate from artifact envelope policy.
 #![forbid(unsafe_code)]
 

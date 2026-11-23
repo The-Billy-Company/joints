@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! joints build graph — parsing as algebra.
 //!
 //! One binary, `joints`. Today it carries the rung-1 instrument: import a

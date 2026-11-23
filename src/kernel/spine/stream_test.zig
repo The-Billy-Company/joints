@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The test that matters: a random edit stream, checked after every edit
 //! against a product computed from scratch.
 //!

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Authored object/archive controls for the shipped boundary verifier.
 
 Default discovery uses only bounded in-memory object bytes and temporary files.

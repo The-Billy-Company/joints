@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Retain starting-Rust public API diagnostics after native source correctness."""
 from pathlib import Path
 import json

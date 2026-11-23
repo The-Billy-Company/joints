@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """How many distinct source constructs stand between picorv32.v and a whole parse?
 
 The cold peel in `tool/walls.py` restarts each round from a clean state, and on

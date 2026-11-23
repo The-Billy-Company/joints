@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """`built` counts bytes the tree PLACED. It never asks whether it placed them right.
 
 The board decomposes the corpus into `built + orphan + rubble + spoil` and

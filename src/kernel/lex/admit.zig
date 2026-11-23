@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What the scan is allowed to consider, cut the two ways that are not "does
 //! this pattern match".
 //!

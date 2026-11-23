@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! One LR executor serves deterministic parsing, declared branches, and repairs.
 use crate::{
     ByteSpan, CompiledGrammar, Error, FieldId, ProductionId, Resource, StateId, Stop, Survey,

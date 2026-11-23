@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! One interpreter for every customary, which is the whole claim in one type:
 //! the per-language part is the book, never the code that runs it.
 //!

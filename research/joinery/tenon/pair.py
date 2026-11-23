@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Both trees for one authored witness, side by side, plus `rack`'s verdict.
 
 This lane's defects are places both parsers **succeed** and disagree about

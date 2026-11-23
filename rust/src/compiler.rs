@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Ordered tree-sitter grammar import and a bounded, immutable LALR automaton.
 //!
 //! Lowering retains the tree recipe independently of the parse table. The graph

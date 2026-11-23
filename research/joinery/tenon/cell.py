@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Find the table cell that decides a wrong parent, and read what the press saw.
 
 A wrong-parent defect is one cell. Nothing in `joints parse` will name it -

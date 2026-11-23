@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Put the borrowing back, and watch exactly the right rows go red.
 
 `borrow.py` names the defect and prints the number a repair has to produce.

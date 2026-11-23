@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The folio: the artifact. N languages, one mmap-able file.
 //!
 //! This is the claim the whole package is named for. In tree-sitter a grammar

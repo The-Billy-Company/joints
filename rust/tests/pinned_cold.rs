@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Explicit gates over the already pinned working population. These are not
 //! holdouts: each specimen's own named claims, rather than an acceptance rate,
 //! determine its result. Run with `--ignored --nocapture`.

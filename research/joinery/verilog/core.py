@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What stands between `picorv32` - the module, not the file - and a whole parse.
 
 `named.py` retires the file's cheap damage: two constructs (a `` `ifdef `` inside

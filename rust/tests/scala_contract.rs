@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A pinned witness distinguishes signed literals from rule-shaped comment extras.
 
 #![forbid(unsafe_code)]

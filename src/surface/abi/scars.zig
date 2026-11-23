@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The repair provenance the parser already records, without inventing error
 //! nodes or reconstructing repair spans from the surviving tree.
 const std = @import("std");

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Does the second move cost us the localization lead, and where do repairs sit?
 
 Two questions off one pass of the scar channel, both of which this lane is

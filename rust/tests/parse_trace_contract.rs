@@ -1,4 +1,5 @@
 #![forbid(unsafe_code)]
+// Copyright (c) 2026 The Billy Company
 
 use joints_engine::{
     CompileOptions, CompiledGrammar, Error, ParseLimits, ParseSession, Recovery, Supply,

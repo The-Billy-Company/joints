@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What a previous parse leaves behind for the next one.
 //!
 //! An incremental re-parse is only cheaper than a cold one if it can decline to

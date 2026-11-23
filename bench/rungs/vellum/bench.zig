@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Vellum — what a settled tree costs and what it buys, in both directions.
 //!
 //! A succinct structure trades constant factors for bits, and a board that

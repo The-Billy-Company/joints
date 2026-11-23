@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A token whose extent is not the bytes that decided it.
 //!
 //! The fourth shape, after `offside`'s column stack, `fence`'s span stack and

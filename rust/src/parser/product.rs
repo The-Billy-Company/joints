@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Replay a concrete selected trace before crossing the effect interning boundary.
 //!
 //! Unlike a move-range yield, a full actual trace starts on the grammar's

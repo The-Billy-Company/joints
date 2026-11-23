@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The smallest module that fails, authored rather than shrunk.
 
 `witness.py` lifts real statements out of `picorv32` and clusters them by the

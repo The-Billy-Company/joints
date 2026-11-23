@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Ordered scanner execution with isolated scratch scoring and bounded organs.
 
 use super::{

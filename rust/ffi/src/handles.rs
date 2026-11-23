@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use crate::*;
 use joints_engine::{
     Bank, CompiledGrammar, Document, DocumentPolicy, ParseSession, Query, TreeSnapshot,

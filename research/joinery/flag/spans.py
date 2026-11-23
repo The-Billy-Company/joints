@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Every built byte, filed by what the ORACLE said and by what JOINTS knew.
 
 `rack.py` answers "is this derivation right" against tree-sitter. That answer is

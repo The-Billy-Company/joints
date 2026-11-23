@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Cut a file immediately before its wall. Does the forest become a tree?
 
 This is the falsifier for `standing`, and it is the reason `rubble` replaced it

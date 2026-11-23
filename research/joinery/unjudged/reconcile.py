@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Are verilog's three quoted damage figures the same bytes?
 
 The record quotes three numbers about `picorv32.v` side by side as if they

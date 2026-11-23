@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Conservative prefix reuse over complete source-read dependencies. Regex
 //! events retain bounded interior-read proofs; program events retain full replay.
 //! Unknown regex reads stop validation before the affected transaction.

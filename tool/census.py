@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Thirty grammars, one table: how far does each one get, and what stopped it?
 
 The eleven corpus grammars have had a reach table since the beginning. The

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is each named wall a **gap** in the grammar or a **conflict** in the press?
 
 Six walls on `picorv32.v` are now named to a single line of verilog each. That

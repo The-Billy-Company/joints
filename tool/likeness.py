@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Is the generated corpus like real code, or is it measuring its own shape?
 
 `tool/order.py` builds a synthetic file per grammar - N small statements and one

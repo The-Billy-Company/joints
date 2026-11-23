@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A break the line demands but does not spell.
 //!
 //! Some languages end a statement with a token that occupies no bytes.

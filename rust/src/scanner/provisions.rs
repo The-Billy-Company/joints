@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Stateless external spellings, bound by the scanner's complete token cohort.
 //!
 //! Transcribed from `src/kernel/lex/outside.zig::roll`. A shared token name

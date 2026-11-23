@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Rung 4 - bits per production, against the tree-sitter `.so` for the same grammar.
 
 `bench.py`'s `artifact` axis already weighs the two files against each other.

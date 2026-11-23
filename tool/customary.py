@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Rung 1 of `research/customary/TESTING.md`: does the frozen algebra hold?
 
 Two questions, and the point of asking them here rather than in Zig is that both

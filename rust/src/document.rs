@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! An editable file owns its parser, effect space, and immutable current version.
 //! A failed edit may discard scratch work, but never publishes half a version.
 

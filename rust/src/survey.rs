@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Bounded speculative segments over unknown prefixes, separate from parsing.
 //!
 //! A limb shares one pushed symbol string across several possible floors. Every

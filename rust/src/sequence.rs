@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A persistent, measured AVL sequence of actual parse-move effects.
 //!
 //! Leaves are ordered by index even when their byte weight is zero. Effects

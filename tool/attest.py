@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which oracle answered.
 
 `stamp.py` records fourteen fields about a run and **all fourteen are about

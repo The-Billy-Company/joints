@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What a node spells as a token, and the standing it spells it at.
 //!
 //! A terminal's identity is two facts rather than one: the bytes it matches,

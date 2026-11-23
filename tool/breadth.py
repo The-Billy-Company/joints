@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Press the held-out grammars, and say plainly where each one stops.
 
 The eleven in `research/joinery/corpus/` are a training set. Every lane that

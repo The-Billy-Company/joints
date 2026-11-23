@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use super::*;
 fn graph() -> Arc<Automaton> {
     Arc::new(Automaton::from_tree_sitter(br#"{"name":"memo","rules":{"doc":{"type":"CHOICE","members":[{"type":"STRING","value":"x"},{"type":"SEQ","members":[{"type":"STRING","value":"("},{"type":"SYMBOL","name":"doc"},{"type":"STRING","value":")"}]}]}},"extras":[]}"#).unwrap())

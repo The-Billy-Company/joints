@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! LALR(1) lookaheads by the DeRemer-Pennello relations, and the action table
 //! they decide.
 //!

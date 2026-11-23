@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Small real-grammar regressions captured from the independent pinned oracle.
 
 #![forbid(unsafe_code)]

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The spine as a file sees it: leaves in byte order, and an edit stated the
 //! way an editor states one.
 //!

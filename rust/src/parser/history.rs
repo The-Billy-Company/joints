@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A private persistent sequence for speculative parse histories.
 //!
 //! Callers must precharge each operation's work before calling it. Histories

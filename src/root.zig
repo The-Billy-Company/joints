@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! joints — parsing as algebra.
 //!
 //! Tree-sitter treats a grammar as a program to generate. joints treats it as

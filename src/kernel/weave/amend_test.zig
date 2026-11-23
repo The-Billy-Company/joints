@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The test that matters: a random edit stream over a real grammar and a real
 //! file, checked after every edit against a parse from scratch.
 //!

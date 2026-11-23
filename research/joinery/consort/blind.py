@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which boards on this disk made a claim about agreement, and which only think they did.
 
 `square` is the one column that is a claim about a second parser. It comes off a

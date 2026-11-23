@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Does the amended tree abide by a cold parse of the same bytes.
 
 `rack --square` is the honest guard against a policy that buys speed with wrong

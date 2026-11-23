@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Bounded proofs over a borrowed LR stack. No syntax or scanner state changes.
 
 use crate::compiler::{Action, Automaton, Lookahead, Pattern, Shape};

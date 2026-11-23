@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """`field.py` - how much of tree-sitter's field can this press build tables for?
 
 Every number this repository quotes is measured over the same thirty grammars it

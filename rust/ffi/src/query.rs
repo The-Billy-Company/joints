@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use crate::*;
 use joints_engine::{ForeignPolicy, Query};
 use std::sync::Arc;

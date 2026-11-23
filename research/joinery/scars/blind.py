@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """How much of every board column is downstream of a repair nobody was counting.
 
 `Cold.canopy` is the known case: an instrument decides a byte was read as the

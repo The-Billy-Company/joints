@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Layout the parser *commands*, where the offside rule is layout a scanner
 //! detects. Haskell's, and the inversion is the whole module.
 //!

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Hold the parse to costing the same for the same work in a different order.
 
 This is a complexity gate, not a speed gate. It asserts nothing about how long a

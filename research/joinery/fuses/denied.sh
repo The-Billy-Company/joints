@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # Splits taken and splits refused, per grammar, off one pinned binary.
 #
 # `denied` is the only honest way to ask whether a fork cap is a limit on

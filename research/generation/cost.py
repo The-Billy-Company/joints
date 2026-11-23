@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What the generation ledger costs, with the process included.
 
 The flattery this guards against was committed in this exact repo one lane ago:

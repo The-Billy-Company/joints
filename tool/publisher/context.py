@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Bind original release bytes to a signed tag and a proven artifact run."""
 
 import json

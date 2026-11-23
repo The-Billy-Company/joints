@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """If the parse resumed at each wall instead of stopping, how much would it cover?
 
 The census says 5 of 30 grammars whole and 6.1% of bytes reached, with eighteen

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The ordinary parse, kept on purpose.
 //!
 //! Nothing in joints's pitch is about walking a file left to right — that is

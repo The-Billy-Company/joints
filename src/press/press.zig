@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A grammar in, an automaton and its table out — the one entry point the rest
 //! of the package builds tables through.
 //!

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The wall, in one line of verilog, and what it costs picorv32.v.
 
 `inside.py` could not find a statement form whose removal *helped* - every arm

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What does the mend budget actually protect against?
 
 The recovery loop is capped. It was a count (`1 << 14` mends) and is now a share

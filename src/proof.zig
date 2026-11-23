@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The test build's root, and nothing else's root. e2
 //!
 //! `zig build test` collects only the tests reachable from its root module's

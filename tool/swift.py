@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Check the production Swift scanner against frozen independent source trees.
 
 Run after `tool/grammars.py fetch` and a native build. Both the CLI and the

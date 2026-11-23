@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Who the `warp` bytes are, and the cross-tab `airy` cannot see.
 
 Reads both trees through `plumb.read` - the same reader `rack.survey` uses, so

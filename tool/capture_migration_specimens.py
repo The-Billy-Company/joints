@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Record the working specimens against an already frozen private Zig binary.
 
 Keep desired .expect claims intact, including claims the reference fails. This

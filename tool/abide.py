@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Does a press change still abide by the hand verdicts?
 
 `built`, `nodes` and `standing` are unions over spans, so they are blind to

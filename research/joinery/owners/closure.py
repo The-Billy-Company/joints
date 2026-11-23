@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The grammar side of the ownership question: what can this position take?
 
 `research/joinery/verilog/reach.py` answered it for six walls by handing the

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Admission controls for the native-host starting-Rust diagnostic."""
 from pathlib import Path
 import json

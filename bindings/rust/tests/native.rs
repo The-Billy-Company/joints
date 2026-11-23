@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Integration checks against the real linked native parser and query engine.
 
 use std::path::PathBuf;

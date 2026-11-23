@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What company does a zero-width separator keep in an LR row?
 
 The haskell lane licensed its late-answering layout hand with a measurement

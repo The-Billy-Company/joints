@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Offline controls; no native/Cargo build, vendor, install, or network activity."""
 import hashlib
 import io

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Verilog's `veiled` bytes, priced by verdict instead of by default.
 
 `rack.py` splits bytes-under-no-leaf into `warp` (a token they built and we did

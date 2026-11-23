@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which of these walls does the file itself refuse, asked of one parse.
 
 `../reprice/` left 18,146 B of the wall board `untested` and named the reason:

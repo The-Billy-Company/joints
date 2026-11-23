@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Hash directives share Swift's raw-string scanner entry, but have no state.
 //! The embedded book owns the raw-string marks; an open mark suppresses this
 //! entry. Bind this extension only with that book's known protocol.

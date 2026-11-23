@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Static numeric precedence resolves before dynamic ranking or declarations.
 #![forbid(unsafe_code)]
 

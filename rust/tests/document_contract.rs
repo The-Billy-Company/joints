@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Every published edit is checked against an independent cold session.
 #![forbid(unsafe_code)]
 

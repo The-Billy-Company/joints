@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """How much of the board's `square` was read cleanly, and how much stands on a repair?
 
 `rack.py` scores every built byte into one bucket and says nothing about the

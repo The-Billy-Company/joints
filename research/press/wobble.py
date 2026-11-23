@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Where two mints of one grammar differ, section by section and byte by byte.
 
 The question `RESULT-1-identity.md` left open is whether a press that is not

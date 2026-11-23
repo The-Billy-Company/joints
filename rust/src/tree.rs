@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use std::{num::NonZeroU32, ops::Range, sync::Arc};
 
 use crate::{CompiledGrammar, FieldId, ProductionId, StateId, SymbolId};

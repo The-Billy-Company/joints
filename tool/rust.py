@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Build the source irgx dependency privately, then run one native Cargo command.
 
 The current Rust API needs additive native exports absent from irgx's existing

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The matcher against a real pressed grammar and a real parse.
 //!
 //! Every expectation below was derived from `test/grammar/json.json` and from

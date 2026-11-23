@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The top-level roots of one parse, so a big `built` can be checked for being
 one dishonest root over a hole rather than a tree."""
 import re, sys, tempfile

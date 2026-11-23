@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The 49,446 bytes, one smallest failing module at a time.
 
 Ablation is finished here and the reason is now a house rule: blanking a

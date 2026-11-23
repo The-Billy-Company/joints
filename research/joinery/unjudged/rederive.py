@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Read tree-sitter's tree a second way, with no indentation in the route.
 
 `plumb.oracle` builds the oracle from `tree-sitter parse --cst`, whose nesting is

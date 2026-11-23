@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """`plumb` asks whether a byte's *token* is right. Nothing asks whether its *tree* is.
 
 `plumb.py` indexes each byte to the deepest node covering it and compares the

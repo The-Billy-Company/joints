@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use std::ffi::CStr;
 use std::fmt;
 use std::ptr::NonNull;

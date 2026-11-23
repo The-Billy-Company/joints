@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Stateless bounded interiors: permissions select a mark, byte walks find its extent.
 
 use super::{ScanHit, ScannerError, charge};

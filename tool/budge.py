@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Every field an instrument reports, and whether it has ever moved.
 
 `still against` refuses a comparison whose evidence is byte-identical either

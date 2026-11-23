@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What fraction of the written record has asked a second parser, and is it rising.
 
 `onlydamage.py` answers *which pages* are blind and ranks them for repair. This

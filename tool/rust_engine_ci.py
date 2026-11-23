@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Run source Rust correctness on native CI hosts, without packaging or cutover.
 
 Inputs are the checked-out sources and the public grammar pins. Native108

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Turn `grammars.toml` back into files, and say whether the files still match.
 
 `upstream/` is gitignored on purpose, so the grammars every measurement runs

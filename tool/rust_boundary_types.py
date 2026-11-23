@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Record and binary-layout types for the native Rust archive boundary proof.
 
 The records preserve the receipt's existing JSON representation. Binary tuples

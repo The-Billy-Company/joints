@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The compiler against a real pressed grammar, because the interesting half
 //! is the resolution and a hand-built symbol table cannot get that wrong.
 //!

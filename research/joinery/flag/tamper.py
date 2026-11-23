@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Corrupt the audit four ways and require the board to say no to each.
 
 `tool/standing.py` grew a column that subtracts 60,138 bytes from its own

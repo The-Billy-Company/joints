@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Capture every grammar's parse tree, so a change can be judged as trees.
 
 A folio's sha256 is not an oracle and neither is a binary's: two presses can

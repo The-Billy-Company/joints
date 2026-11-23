@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Owned parser handles and borrowed nodes over the native C ABI."""
 
 from __future__ import annotations

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """How many walls deep is the tail, and where does the parse actually stop?
 
 The census reports each grammar's **first** wall and nothing after it. Fourteen

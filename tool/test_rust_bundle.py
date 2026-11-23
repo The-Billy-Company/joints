@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """A fresh delivery bundle must retain and prove the original member payloads."""
 import hashlib
 from pathlib import Path

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """`unwindowed` is not `unjudged`, and most of it is `unframed` under another name.
 
 `Seen.blind` is `unjudged + unwindowed` and the board printed the pair under

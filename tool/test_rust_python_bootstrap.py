@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Pure source-bootstrap controls; every network/process call is mocked."""
 import hashlib
 import io

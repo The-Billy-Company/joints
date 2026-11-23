@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Make the board span two generations on purpose, and watch it say so.
 
 The event: on 2026-08-05 a sibling's `zig build` landed at 11:43:49 and

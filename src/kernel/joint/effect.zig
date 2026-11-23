@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The stack-effect monoid — M2, and the one piece of this design that has to
 //! be proved rather than cited.
 //!

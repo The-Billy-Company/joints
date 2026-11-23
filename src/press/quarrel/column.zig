@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Rung 1: reduction against reduction, inside one column of one state.
 //!
 //! The first rung and the one most easily skipped, because precedence is usually

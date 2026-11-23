@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! One pass over the raw material, in blocks, before anything is a token.
 //!
 //! Everything above this file asks the same three questions of a stretch of

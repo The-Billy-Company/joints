@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The codex: several folios bound as one file. This is where "N languages,
 //! one mmap-able file" stops being a claim and becomes a layout.
 //!

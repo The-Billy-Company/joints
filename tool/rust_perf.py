@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Compare two optimized runtime benchmark executables with alternating order.
 
 Build rust/benches/runtime.rs against each source revision first. This recorder

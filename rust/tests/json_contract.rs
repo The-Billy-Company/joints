@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Compare the native engine with frozen outputs from the pinned Zig executable.
 #![forbid(unsafe_code)]
 

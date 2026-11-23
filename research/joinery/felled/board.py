@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Arm against control, one flag apart, across every row and every mend policy.
 
 `../supply/RESULT-1-insert.md` reports the supply's result split by mend policy:

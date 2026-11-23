@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The neighbourhood: what a query matcher asks a tree, and what `children`
 //! alone could not answer.
 //!

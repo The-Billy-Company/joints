@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Package a Rust staticlib as an opaque native archive for C ABI consumers.
 
 Rust LTO recognizes *.rcgu.o members bundled inside an rlib as Rust code and

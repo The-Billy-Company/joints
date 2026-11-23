@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What does the standing tree save, and what does one broken byte cost?
 
 `amend.py` asks what one keystroke costs at seven cut positions of one grammar.

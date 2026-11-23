@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Sort a grammar's external terminals by MECHANISM, derived from the grammar.
 
 The question a lane has to answer before it can stand in for an external scanner

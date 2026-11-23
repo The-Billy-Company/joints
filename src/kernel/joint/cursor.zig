@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Running a segment: the thing that turns a run of tokens into one element of
 //! the monoid.
 //!

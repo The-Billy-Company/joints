@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Deciding a contested cell: what a state does when it could both read on and
 //! fold up, or fold up two different ways.
 //!

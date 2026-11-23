@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The memory a customary is allowed to have, and nothing else.
 //!
 //! Every external scanner in the eight-grammar census keeps its state in one of

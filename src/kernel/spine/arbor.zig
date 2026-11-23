@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The wood the spine is cut from: nodes in an arena, their annotations, and
 //! the rotations that keep the thing shallow.
 //!

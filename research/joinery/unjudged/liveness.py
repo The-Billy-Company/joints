@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Can each of `rack`'s columns take more than one value on the population it is read over?
 
 A field that only ever reads one number is not a field, and nothing on this

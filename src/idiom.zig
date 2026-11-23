@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Does the package speak its own idiom? One root, one question, its own step.
 //!
 //! `zig build idiom`. Not part of `test`, and not in `proof.zig`, for a measured

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! One rule body, spread into every straight run of symbols it admits.
 //!
 //! This is the EBNF-to-BNF half of the front end, and `Alt` is the only thing

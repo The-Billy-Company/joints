@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `libjnt` - the C-ABI artifact's root, and nothing else.
 //!
 //! A different root from `src/root.zig` on purpose, the same split the

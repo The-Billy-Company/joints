@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Re-price scala's pair on a tree that is not carrying a regression, with an oracle.
 
 `vacuity/RESULT-5-pairs.md` priced scala's two seatings at −4,970 and −10,326

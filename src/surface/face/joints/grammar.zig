@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `joints grammar` - import a tree-sitter grammar and report its shape.
 //!
 //! The verb that answers "what did tree-sitter actually declare?" before any

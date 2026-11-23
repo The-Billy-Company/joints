@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which instruments have a second parser in the question they ask.
 
 The blind axis asks a page to quote a column of the oracle's. That demand is

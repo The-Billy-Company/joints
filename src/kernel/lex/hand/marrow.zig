@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Content bounded by marks the parser itself lexes.
 //!
 //! The third shape an external scanner comes in, after `offside`'s column stack

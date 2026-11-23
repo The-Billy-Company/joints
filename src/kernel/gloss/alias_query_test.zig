@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A query sees the name and namedness a use-site alias gives a node, while a
 //! supertype asks about the symbol that node reduced. These can disagree in
 //! either direction, so a grammar with only ordinary names cannot guard them.

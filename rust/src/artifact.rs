@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Owned, checked compiled data. Loading native tables never constructs LR states.
 //!
 //! Version three uses explicit little-endian values, canonical sorted maps and a

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The three walls `modules.py` found, priced one at a time and together.
 
 `modules.py` split picorv32.v into its eight `module`/`endmodule` blocks and

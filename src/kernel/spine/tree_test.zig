@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The boring parts of the spine, which is where a balanced tree actually goes
 //! wrong: nothing in it, one thing in it, the thing at either end, and a
 //! rotation that carried the wrong product.

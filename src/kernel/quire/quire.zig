@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The quire: the live, editable tree a parse yields.
 //!
 //! A quire is the loose gathering of leaves before it is bound, which is

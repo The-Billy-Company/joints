@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What a rule does once its guard held: the actions, in the order they are
 //! written.
 //!

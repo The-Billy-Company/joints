@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The word: a tree's parentheses held on the spine, so an edit does not
 //! re-index the sheet.
 //!

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Explicit full-profile witness; fetch the pinned working grammar before running.
 
 #![forbid(unsafe_code)]

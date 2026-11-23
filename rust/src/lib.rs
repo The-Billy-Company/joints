@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! A native parser runtime: compile a grammar once, parse with worker-owned
 //! sessions, and retain immutable trees independently of those sessions.
 #![forbid(unsafe_code)]

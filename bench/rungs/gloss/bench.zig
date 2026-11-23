@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Gloss — can we compile the queries people actually wrote, and what does
 //! pressing them buy?
 //!

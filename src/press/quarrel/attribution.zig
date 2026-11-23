@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Rung 4: whose ambiguity is left, once precedence and associativity have both
 //! declined to say.
 //!

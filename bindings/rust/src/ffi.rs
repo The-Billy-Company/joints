@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use std::ffi::{c_char, c_void};
 
 pub(crate) type Handle = c_void;

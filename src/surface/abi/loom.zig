@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The edit door: a file held open, and what one keystroke costs.
 //!
 //! `jnt_parse` answers "what is this file". This answers "what is it now, given

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use crate::*;
 use joints_engine::{ByteSpan, Document, DocumentOptions, DocumentPolicy, Recovery, Reuse, Supply};
 use std::sync::Arc;

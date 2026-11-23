@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use std::ptr::{self, NonNull};
 
 use crate::{Error, ErrorKind, Node, Parser, Result, Tree, ffi};

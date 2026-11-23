@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Where are the bytes no root ever got over?
 
 `spoil` is a *count* - the complement of the union of the top-level root spans -

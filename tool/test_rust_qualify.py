@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Qualification must reject incomplete observations and retain failed commands."""
 import json
 import os

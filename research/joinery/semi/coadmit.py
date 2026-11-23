@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What else is legal where a semicolon is - the co-admission census.
 
 **Superseded by `population.py`; kept only as the record of a wrong answer.**

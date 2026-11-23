@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What the reader has to get right, ordered by how often the corpus says it.
 //!
 //! Every literal in this file that looks strange is a real line from

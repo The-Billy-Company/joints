@@ -1,3 +1,4 @@
+; Copyright (c) 2026 The Billy Company
 ((_ name: "\"\"\"" @child) @parent)
 ((_ condition: "\"\"\"" @child) @parent)
 ((_ alternative: "\"\"\"" @child) @parent)

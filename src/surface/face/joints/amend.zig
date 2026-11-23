@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `joints amend` - a file, a series of edits, and the tree after each one.
 //!
 //! `parse` answers "what is this file"; this answers "what is it now, given

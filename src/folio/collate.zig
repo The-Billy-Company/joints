@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The reader: bytes in, a folio you can ask questions of, or a named refusal.
 //!
 //! `open` proves the whole file before it answers anything - magic, version,

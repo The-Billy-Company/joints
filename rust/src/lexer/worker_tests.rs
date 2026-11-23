@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 use super::*;
 
 fn sample(pattern: &str) -> Lexer {

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Gathering a quire: the parse loop that keeps what the reduction was for.
 //!
 //! `walk/drive.zig` walks the same automaton and says in its own comment that

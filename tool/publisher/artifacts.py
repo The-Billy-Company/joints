@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Prove downloaded payloads are the original authenticated build artifacts."""
 
 import hashlib

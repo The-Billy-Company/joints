@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The fixture the rungs are walked on: one state's row at a time, and the
 //! scratch that makes doing it thirty thousand times affordable.
 //!

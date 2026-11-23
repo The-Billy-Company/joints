@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Did any arm move a grammar its rows cannot seat? Every column, every arm.
 
 `sighted.py score` prints the three columns a reader wants to see. This asks

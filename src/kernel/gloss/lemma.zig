@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The grammar's facts, indexed the way a query asks for them.
 //!
 //! A folio stores names the wrong way round for a query. It is id-indexed -

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Independent witnesses from the pinned, unsealed working corpus.
 
 #![forbid(unsafe_code)]

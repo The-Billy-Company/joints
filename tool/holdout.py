@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """`holdout.py` - twenty grammars nobody is allowed to diagnose against.
 
 Every number this repository quotes is measured over the thirty grammars it was

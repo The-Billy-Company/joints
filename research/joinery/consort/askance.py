@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which pages name a grammar whose `standing` and `trued` disagree.
 
 `onlydamage.py` asks *did this page ever quote the oracle*. That is a question

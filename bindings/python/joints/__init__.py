@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Parse grammar folios and run structural queries through libjnt.
 
 Banks own parsers, parsers own trees and queries. Use nested context managers

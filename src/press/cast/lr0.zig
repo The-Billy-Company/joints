@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The LR(0) canonical collection: the shape of the automaton, before any
 //! question of lookahead.
 //!

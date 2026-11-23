@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The writer: a pressed grammar in, one sealed buffer of folio bytes out.
 //!
 //! Two passes, because the header has to say how long the file is before the

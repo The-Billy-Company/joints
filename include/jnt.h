@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 /* joints — parsing as algebra, over a C ABI.
  *
  * One library, every language: open a BANK (a .folio holding one grammar, a

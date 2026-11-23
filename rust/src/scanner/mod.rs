@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Stateful scanner programs are immutable; a parse owns every mutable organ.
 
 mod bounded;

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! grain - what the bytes are shaped like, before any of them is a token.
 //!
 //! The lowest zone in the charter, and the only one that reads nothing of this

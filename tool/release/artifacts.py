@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Build, prove, and resolve the separate-library experimental release."""
 
 import argparse

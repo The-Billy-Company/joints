@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Which half of reuse is failing, per grammar, on the same edits collate times.
 
 `collate.py keystroke` reports one number per grammar - microseconds - and one

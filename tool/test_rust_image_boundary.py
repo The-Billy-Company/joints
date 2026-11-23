@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Prospective pure controls for the explicit Image1 static boundary family.
 
 All archive bytes and transform commands below are authored or mocked. Native

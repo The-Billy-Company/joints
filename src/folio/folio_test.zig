@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The gate that guards the format: press, pack, load, and compare field by
 //! field - then break the bytes on purpose, one failure mode at a time, and
 //! insist on the named refusal.

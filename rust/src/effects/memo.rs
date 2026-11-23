@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Bounded, optional storage of successful immutable effect operations.
 //! Owners are checked by EffectStore before lookup. Every index keeps all32bits.
 use super::{Effect, Repr};

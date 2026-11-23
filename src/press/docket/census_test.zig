@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The census as a program: thirty grammars in, one owner per wall out.
 //!
 //! Every grammar that does not parse whole stops somewhere, and every round of

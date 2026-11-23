@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Export and validate a standalone local Rust candidate; never publish it.
 
 The exported layout deliberately preserves joints/rust -> ../../irregex. The
