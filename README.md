@@ -13,11 +13,11 @@ established for each consumer's inputs.
 
 ## Current status
 
-Version **0.1.0** is experimental. The Python and Rust packages require a
+Joints is experimental; the Python and Rust packages require a
 separately supplied, target-matching `libjnt` with **ABI 2**. The release
-provides native archives for Linux x86_64 and macOS arm64. They are built and
-tested on Ubuntu 24.04 (glibc 2.39) and macOS 14 respectively; other targets
-currently require a source build.
+provides native archives for Linux x86_64 and macOS arm64. Our release checks
+build and test on Ubuntu 24.04 (glibc 2.39) and macOS 15 respectively; other
+targets currently require a source build.
 
 | Interface | Implemented today |
 |---|---|
