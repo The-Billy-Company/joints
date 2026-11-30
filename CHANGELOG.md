@@ -5,6 +5,13 @@ remain attached to their original sources and binaries in the dossiers.
 
 <!-- towncrier release notes start -->
 
+## [0.1.2] - 2026-11-30
+
+### Fixed
+
+- We keep Python triple-string escapes and their following blank lines inside the open string, preserving enclosing block indentation until the closing delimiter.
+- We run native release checks on macOS 15 after GitHub retired its macOS 14 runners.
+
 ## [0.1.1] - 2026-10-26
 
 We fix Swift conditional directives and hash literals in the embedded scanner.
