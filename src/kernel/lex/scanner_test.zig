@@ -861,6 +861,53 @@ test "scanner: a file does not inherit the last file's blocks" {
     try expectWalk(&f, "a\nb", &.{ "name", "_newline", "name", "_newline" });
 }
 
+test "scanner: a string escape leaves the enclosing block standing" {
+    const grammar =
+        \\{"name":"t","rules":{
+        \\ "doc":{"type":"REPEAT1","content":{"type":"CHOICE","members":[
+        \\   {"type":"SYMBOL","name":"_newline"},{"type":"SYMBOL","name":"_indent"},
+        \\   {"type":"SYMBOL","name":"_dedent"},{"type":"SYMBOL","name":"name"},
+        \\   {"type":"SYMBOL","name":"string_start"},{"type":"SYMBOL","name":"_string_content"},
+        \\   {"type":"SYMBOL","name":"string_end"},{"type":"SYMBOL","name":"escape_interpolation"},
+        \\   {"type":"SYMBOL","name":"escape_sequence"}]}},
+        \\ "name":{"type":"PATTERN","value":"[a-z]+"},
+        \\ "escape_sequence":{"type":"TOKEN","content":{"type":"PATTERN","value":"\\\\(?:.|\\r?\\n)"}}},
+        \\ "extras":[{"type":"PATTERN","value":"[ \\t\\n]"},{"type":"SYMBOL","name":"comment"}],
+        \\ "externals":[{"type":"SYMBOL","name":"_newline"},{"type":"SYMBOL","name":"_indent"},
+        \\   {"type":"SYMBOL","name":"_dedent"},{"type":"SYMBOL","name":"comment"},
+        \\   {"type":"SYMBOL","name":"string_start"},{"type":"SYMBOL","name":"_string_content"},
+        \\   {"type":"SYMBOL","name":"string_end"},{"type":"SYMBOL","name":"escape_interpolation"}]}
+    ;
+    var f = try Fixture.init(grammar);
+    defer f.deinit();
+    var all = try everything(&f);
+    defer all.deinit(t.allocator);
+    var opening = try f.sc.expecting(t.allocator);
+    defer opening.deinit(t.allocator);
+    opening.admit(&f.sc, f.symbolOf("string_start"));
+    var inside = try f.sc.expecting(t.allocator);
+    defer inside.deinit(t.allocator);
+    for ([_][]const u8{ "_string_content", "string_end", "escape_interpolation", "escape_sequence" }) |name|
+        inside.admit(&f.sc, f.symbolOf(name));
+
+    for ([_][]const u8{ "a\n  \"\"\"\\\n\nbody\"\"\"\nc", "a\n  f\"\"\"\\\n\nbody\"\"\"\nc" }) |source| {
+        f.sc.rewind();
+        var at = try expectTake(&f, source, 0, &all, "name", 1);
+        try expectStep(&f, source, at, &all, "_indent", 0);
+        try expectStep(&f, source, at, &all, "_newline", 0);
+        const prefix: u32 = if (source[4] == 'f') 4 else 3;
+        at = try expectTake(&f, source, at, &opening, "string_start", prefix);
+        // The ordinary lexer owns escapes; declining string content must not
+        // turn their following blank line into a block boundary.
+        at = try expectTake(&f, source, at, &inside, "escape_sequence", 2);
+        at = try expectTake(&f, source, at, &inside, "_string_content", 5);
+        at = try expectTake(&f, source, at, &inside, "string_end", 3);
+        try expectStep(&f, source, at, &all, "_dedent", 0);
+        try expectStep(&f, source, at, &all, "_newline", 0);
+        _ = try expectTake(&f, source, at, &all, "name", 1);
+    }
+}
+
 test "scanner: a delimited span's terminals go to the hand, not to the roll" {
     // `string_content` has a row in `outside.roll` - Rust's spelling, `[^"\\]+`
     // - and Ruby declares a fence troupe that claims the same name. The hand

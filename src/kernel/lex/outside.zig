@@ -2264,9 +2264,9 @@ fn layout(
     }
     if (c.dedent) |sym| dedent: {
         if (lead.column >= here or carry.columns.depth() <= 1) break :dedent;
-        // Inside a format string an unindented line is the interpolation's, not
-        // the block's, so no dedent is owed.
-        if (carry.spans.innermost()) |span| if (span.format) break :dedent;
+        // A multiline string or interpolation owns unindented lines until its
+        // closing delimiter, so the enclosing block still stands.
+        if (carry.spans.innermost()) |span| if (span.format or span.triple) break :dedent;
         // A comment indented with the block it follows defers the dedent, so
         // that a comment trailing a block is not read as leaving it.
         if (lead.comment) |col| if (col >= here) break :dedent;
