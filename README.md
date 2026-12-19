@@ -1,46 +1,119 @@
-# joints: Grammars as Data
+# joints
 
-joints is an experimental parsing engine written in Zig. It imports
-tree-sitter `grammar.json` files and compiles them into tables stored as data.
-A **folio** holds one grammar; a **codex** holds several. The same native
-engine reads those artifacts, parses source, and answers structural queries.
-It does not link or invoke the tree-sitter runtime.
+joints is an experimental parsing engine written in Zig. It is designed around
+two goals:
 
-The implementation includes a CLI, a C ABI, and Python and Rust source
-bindings. It is being integrated into Billy's Regulator for Python linting.
-Language coverage, query compatibility, and performance still need to be
-established for each consumer's inputs.
+- **Grammars as data, not generated C**: joints imports tree-sitter
+  `grammar.json` files and compiles them into compact, memory-mapped data files
+  — a **folio** for one language, or a **codex** for many. One native binary
+  and one `libjnt` library parse every language without a per-language C
+  compiler, shared library, or tree-sitter runtime.
+- **Parsing as algebra**: Lexing, LR stack effects, tree shape, and error
+  recovery share one associative model composed along a balanced tree
+  (**spine**). Edits recompute only the `O(log n)` products above the change,
+  and repairs are recorded as explicit scars rather than invented `ERROR` nodes.
 
-## Current status
+We built joints because compiling every grammar into a multi-megabyte C program
+turns language support into a build and distribution problem. Treating a grammar
+as a verified data artifact lets one engine parse source, maintain live trees
+across edits, and run compiled `.scm` queries in process.
 
-Joints is experimental; the Python and Rust packages require a
-separately supplied, target-matching `libjnt` with **ABI 2**. The release
-provides native archives for Linux x86_64 and macOS arm64. Our release checks
-build and test on Ubuntu 24.04 (glibc 2.39) and macOS 15 respectively; other
-targets currently require a source build.
+| Folder | Contents |
+| --- | --- |
+| [`src/press/`](src/press/README.md) | Tree-sitter `grammar.json` importer, LALR(1) table builder, and conflict resolution |
+| [`src/folio/`](src/folio/README.md) | Fail-closed, mmap-able, BLAKE3-sealed single-language folios and multi-language codices |
+| [`src/kernel/`](src/kernel/) | SIMD line indexing (`grain`), state-directed lexing (`lex`), stack effects (`joint`), AVL `spine`, live/succinct trees (`quire`/`vellum`), incremental `weave`, and compiled `.scm` queries (`gloss`) |
+| [`src/surface/abi/`](src/surface/abi/README.md) & [`include/jnt.h`](include/jnt.h) | Native C ABI (`libjnt`, ABI 2) and the eight-verb `joints` CLI (`src/surface/face/`) |
+| [`bindings/`](bindings/) | Experimental [Python](bindings/python/README.md) (3.12+) and [Rust](bindings/rust/README.md) (1.85+) source bindings over `libjnt` |
+| [`customary/`](customary/) | External scanner rules stored as data and embedded into the binary at build time |
+| [`rust/`](rust/README.md) | In-progress native Rust engine migration (`joints-engine`, `joints-ffi`); Zig remains the default |
+| [`research/`](research/README.md) & [`tool/`](tool/README.md) | Algebraic design ([`LANDSCAPE.md`](research/LANDSCAPE.md)), falsifiers, reproducible grammar pins ([`grammars.toml`](grammars.toml)), and validation harnesses |
 
-| Interface | Implemented today |
-|---|---|
-| CLI | Grammar compilation, parsing, incremental edits, queries, and diagnostics. |
-| C ABI | Grammar banks, parsing, incremental weave, queries, node traversal, and repair evidence. |
-| Python | Strict and diagnostic parsing, queries, node traversal, and checked handle lifetimes. Requires Python 3.12 or newer. |
-| Rust | Strict and diagnostic parsing, queries, node traversal, borrowed or owned parsers, and checked owner lifetimes. Requires Rust 1.85 or newer. |
+## Overview
 
-Python and Rust currently expose immutable parses. Incremental editing is
-available through the CLI and C ABI; it has not been wrapped in those bindings.
+joints follows a bookmaking pipeline from grammar source to live, queryable
+trees:
 
-Billy's [Regulator](https://github.com/The-Billy-Company/billy/tree/main/libs/tools/regulator)
-replaces its custom Python lint ratchets. Its required native compatibility
-leg pins Joints and irregex and compares the configured facets, locations,
-suppressions, findings, and baselines with the incumbent frontend. The
-incumbent remains Regulator's default. That consumer contract does not establish
-full tree or query equivalence for every grammar.
+```text
+grammar.json ──▶ press ──▶ folio / codex (mmap, BLAKE3-sealed)
+                                │
+  source bytes ──▶ grain + lex (irregex) ──▶ joint + spine (AVL)
+                                                    │
+                                    weave ──▶ quire / vellum ──▶ gloss (.scm)
+                                                    │
+                                       joints CLI  /  libjnt (ABI 2)
+                                                          ├── Python binding
+                                                          └── Rust binding
+```
 
-## Build from source
+At mint time, **press** lowers a tree-sitter `grammar.json` into LALR(1) action
+and goto tables, and **folio** seals them into a fixed-directory binary that
+maps straight into memory with zero parsing on load. At parse time, **grain**
+indexes line starts and indentation in 64-byte SIMD blocks, **lex** runs
+state-directed longest-match scanning through `irregex`, and **joint** composes
+LR stack effects along an AVL **spine** so an edit invalidates only the path
+above the touched segment.
 
-Use **Zig 0.16.0** and clone irregex beside joints: the build manifest resolves
-it through `../irregex`. The commands below select the irregex commit used by
-Billy's native compatibility gate.
+Trees live in a flat `u32`-indexed arena (**quire**) and can settle into a
+balanced-parenthesis succinct encoding (**vellum**). When source is malformed,
+joints never fabricates a fake root or `ERROR` node: it returns the completed
+forest alongside exact deletion and supplied-token **scars**. Strict binding
+calls require an accepted, sound, single-root parse with zero scars; diagnostic
+calls keep the partial forest and repair evidence.
+
+## Highlights
+
+### Press, folio & queries
+
+- **[Press](src/press/README.md) & [Folio](src/folio/README.md)** — Imports
+  tree-sitter `grammar.json` files (preserving node and field names byte-for-
+  byte so existing `.scm` queries carry over), computes DeRemer–Pennello
+  LALR(1) tables, and packs them into an eight-aligned, 31-section,
+  BLAKE3-sealed file. Loading validates the schema digest and every offset up
+  front and allocates nothing; a **codex** bundles many languages into one file.
+- **[Gloss](src/kernel/gloss/README.md)** — Compiles tree-sitter `.scm` queries
+  ahead of time into integer symbol/field IDs, supertype membership sets, and
+  compiled `irregex` predicates (`#eq?`, `#not-eq?`, `#any-of?`, `#match?`,
+  `#not-match?`), with static reachability checks and an explicit policy
+  (`refuse`, `admit`, or `deny`) for editor-specific directives like `#set!`.
+- **[Lex](src/kernel/lex/README.md) & [`customary/`](customary/)** — Treats
+  lexing as a state-directed anchored longest-match query over an `irregex`
+  slate, replacing most per-language C external scanners with data-driven rules
+  in `customary/` and shared stateful hands for indentation, delimiters, and
+  layout.
+
+### Incremental kernel, ABI & bindings
+
+- **[Grain](src/kernel/grain/README.md), [Joint](src/kernel/joint/README.md),
+  [Spine](src/kernel/spine/README.md) & [Weave](src/kernel/weave/README.md)** —
+  Combines portable `@Vector(64, u8)` line-ruling sweeps with guarded
+  stack-effect monoids in an AVL tree. `weave` owns an open document's text,
+  spine, and tree together, re-minting only the affected window across edits.
+- **[Quire](src/kernel/quire/README.md) &
+  [Vellum](src/kernel/vellum/README.md)** — Represents live trees in two flat
+  allocations (`nodes` and `kids`) with bounds-checked `u32` handles, and
+  settles static trees into Sadakane–Navarro balanced-parenthesis words (~2.8
+  bits/node for shape, `O(1)` depth and subtree size).
+- **[C ABI](src/surface/abi/README.md), Python & Rust** — Exposes grammar banks,
+  parsing, incremental weaves (`jnt_weave_*`), queries, node traversal, and
+  repair scars through `libjnt` (ABI 2). The [Python](bindings/python/README.md)
+  and [Rust](bindings/rust/README.md) bindings wrap immutable strict/diagnostic
+  parses, queries, and checked handle lifetimes (incremental weaves are exposed
+  through the CLI and C ABI today).
+- **Status & consumer validation** — joints is experimental (`0.1.2`). Billy's
+  [Regulator](https://github.com/The-Billy-Company/billy/tree/main/libs/tools/regulator)
+  runs a pinned native compatibility leg against joints for Python linting, and
+  a safe-Rust rewrite lives under [`rust/`](rust/README.md) while Zig remains
+  the default runtime. Language coverage and query parity vary by grammar pin.
+
+## Getting Started
+
+### Build from source
+
+Requires **Zig 0.16.0** and a sibling
+[`irregex`](https://github.com/The-Billy-Company/irregex) checkout at
+`../irregex` (pinned below to the commit used by Billy's native compatibility
+gate):
 
 ```sh
 git clone https://github.com/The-Billy-Company/irregex
@@ -50,15 +123,18 @@ cd joints
 zig build
 ```
 
-The build installs `zig-out/bin/joints`, shared and static `libjnt` libraries
-under `zig-out/lib`, and `zig-out/include/jnt.h`. Initial builds may download
-pinned build dependencies. Compiling a grammar into a folio does not require a
-per-language C compiler.
+This installs `zig-out/bin/joints`, shared and static `libjnt` libraries under
+`zig-out/lib`, and `zig-out/include/jnt.h`. Prebuilt native archives for Linux
+x86_64 (tested on Ubuntu 24.04 / glibc 2.39) and macOS arm64 (tested on macOS
+15) are published on
+[GitHub Releases](https://github.com/The-Billy-Company/joints/releases); set
+`JOINTS_LIB` (Python) or `JOINTS_LIB_DIR` (Rust) to point bindings at the
+matching ABI 2 library.
 
-## Parse and query
+### Parse and query
 
-The committed JSON grammar provides a quick start without fetching a language
-repository:
+Use the committed JSON grammar fixture to mint a folio, parse a file, and run a
+query:
 
 ```sh
 mkdir -p .local/quickstart
@@ -69,23 +145,17 @@ printf '%s\n' '(number) @value' > .local/quickstart/numbers.scm
 ./zig-out/bin/joints query .local/quickstart/json.folio .local/quickstart/numbers.scm .local/quickstart/example.json --captures
 ```
 
-`mint` also accepts several grammar or folio paths and writes a codex with
-`-o`. Select a language from a codex with `--language=NAME` when parsing,
-querying, or editing. A `grammar.json` can be passed directly in place of a
-folio, at the cost of compiling its tables when it is opened.
+`mint` also bundles multiple grammars or folios into one codex
+(`--language=NAME` selects a member). The CLI exposes eight verbs: `mint`,
+`parse`, `amend` (`FROM..TO=TEXT` byte-offset edits), `query`, `grammar`, `lex`,
+`state`, and `survey`. Note that a CLI parse with exit code `0` may still
+contain repairs; inspect confidence/scars or use the strict binding API for CI
+verdicts.
 
-The CLI has eight verbs: `mint`, `parse`, `amend`, `query`, `grammar`, `lex`,
-`state`, and `survey`. Run it without arguments for the synopsis, or use
-`--version` for the package version. `amend` accepts edits as
-`FROM..TO=TEXT`, with byte offsets in the current source.
+### Python and Rust bindings
 
-A successful CLI parse can contain repairs. Its exit status alone is not a
-strict CI verdict: inspect the confidence and repair evidence, or use the
-strict binding API described below.
-
-## Python and Rust
-
-After the native build, use the Python source binding from this checkout:
+From a built checkout, run Python directly against `zig-out/lib` (set
+`JOINTS_LIB` when deploying outside the checkout):
 
 ```sh
 PYTHONPATH="$PWD/bindings/python" python3 - <<'PYTHON'
@@ -99,79 +169,15 @@ with Bank(".local/quickstart/json.folio") as bank, bank.parser() as parser:
 PYTHON
 ```
 
-The binding searches the checkout's native build. Set `JOINTS_LIB` to an
-explicit library path when deploying elsewhere: `libjnt.so` on Linux or
-`libjnt.dylib` on macOS. Importing the Python package alone does not verify that
-the native library is available.
-
-The Rust binding finds `zig-out/lib` in this checkout and links the static
-archive by default:
+The Rust crate finds `zig-out/lib` in this checkout and links `libjnt.a` by
+default (set `JOINTS_LIB_DIR` externally, or `JOINTS_LINK_KIND=dynamic` for
+shared linking):
 
 ```sh
 cargo test --manifest-path bindings/rust/Cargo.toml
 ```
 
-For a different checkout or packaged crate, set `JOINTS_LIB_DIR` to the
-matching native library directory. `JOINTS_LINK_KIND=dynamic` selects shared
-linking; a downstream application must arrange its runtime library path.
-Neither binding bundles a native library or grammar bank. See the
-[Python](bindings/python/README.md) and [Rust](bindings/rust/README.md) guides
-for installation, API examples, ownership, and worker reuse.
-
-## Confidence and compatibility
-
-A strict binding parse requires **acceptance, a structurally sound tree,
-exactly one root, and no deleted or supplied tokens**. Acceptance and soundness
-alone do not prove that the source was understood without repair.
-
-Python raises `ParseError` on strict refusal; `strict=False` retains the
-forest and repair evidence for diagnostic tools. Rust returns
-`ErrorKind::ParseRefused`; `parse_partial` provides the diagnostic form.
-Nodes expose the original bytes, byte spans, zero-based row and byte-column
-positions, children, fields, parents, and siblings. Handles remain bound to
-their owners and threads; create a bank and parser inside each worker.
-
-Queries use tree-sitter's `.scm` notation and retain capture names, pattern
-indices, and ordered matches. Supported text predicates read the original
-source. Some query constructs and filters remain unsupported; CI callers
-should use the refusal policy for foreign predicates. See the
-[query engine](src/kernel/gloss/README.md) for its contract.
-
-[`grammars.toml`](grammars.toml) pins the grammar artifacts used by the core
-research, breadth checks, and native consumers, including TSX. A pin makes an
-input reproducible; it is not a guarantee of complete language support.
-External scanner support combines built-in Zig mechanisms and scanner rules
-stored as data in [`customary/`](customary/). Grammar constructs whose
-scanner behavior is not implemented can still stop or require repair.
-
-## Design and validation
-
-The press imports a grammar, constructs LR tables, and writes the folio. The
-runtime combines lexical transitions and parser stack effects along a balanced
-tree, retains a live tree for edits, and exposes nodes and queries to hosts.
-Scanner books describe supported stateful scanner behavior for a shared
-interpreter. The research examines where these mechanisms compose and what
-they cost on real inputs.
-
-The code and the research are linked, with separate responsibilities:
-
-| Path | Purpose |
-|---|---|
-| [`src/press/`](src/press/README.md) | Grammar import, table construction, and conflict handling. |
-| [`src/folio/`](src/folio/README.md) | Grammar artifacts, mapping, verification, and codices. |
-| [`src/kernel/`](src/kernel/) | Lexing, stack effects, trees, repair, incremental edits, and queries. |
-| [`src/surface/abi/`](src/surface/abi/README.md) | C ABI; [`include/jnt.h`](include/jnt.h) is its normative header. |
-| [`bindings/`](bindings/) | Python and Rust source interfaces over `libjnt`. |
-| [`research/`](research/README.md) | Claims, prior art, falsifiers, and recorded measurements. |
-| [`tool/`](tool/README.md) | Reproducible grammar fetching, validation, and comparisons. |
-
-Recorded coverage, size, and throughput results apply to the sources, grammar
-pins, binaries, and workloads named in their dossiers. They are not a current
-support matrix or a general performance guarantee. For the design argument,
-start with [LANDSCAPE.md](research/LANDSCAPE.md) and the
-[joinery tests](research/joinery/TESTING.md).
-
-## Checks
+### Run checks
 
 ```sh
 zig build check
@@ -182,10 +188,8 @@ PYTHONPATH=bindings/python python3 -m unittest discover -s bindings/python/tests
 cargo test --manifest-path bindings/rust/Cargo.toml
 ```
 
-Build the native library before running binding checks. `zig build test`
-reaches the library, CLI, and C ABI tests; `face` and `abi` select the latter
-roots. Core tests use the committed JSON grammar. Broader grammar checks
-fetch the immutable inputs separately:
+Core tests run against the committed JSON grammar. To fetch and validate the
+broader pinned grammar corpus in [`grammars.toml`](grammars.toml):
 
 ```sh
 python3 tool/grammars.py fetch
@@ -194,35 +198,45 @@ python3 tool/rung1.py
 python3 tool/standing.py
 ```
 
-The [CI workflow](.github/workflows/ci.yml) checks Linux and macOS builds and
-native bindings, grammar pins, import topology, and measurement provenance.
-[CONTRIBUTING.md](CONTRIBUTING.md) explains the gates and how to measure against
-an immutable binary instead of a shared build directory.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the
+[CI workflow](.github/workflows/ci.yml) for measurement provenance and release
+gates.
 
-## Releases and support
+## Ideas & Prior Art
 
-[Release assets](https://github.com/The-Billy-Company/joints/releases) include
-`joints-0.1.0-linux-x86_64.tar.gz` and `joints-0.1.0-macos-arm64.tar.gz`.
-Each extracts into its own versioned directory with `bin/`, `lib/`, `include/`,
-`grammar/`, and an integrity manifest. Install the Python package or Rust crate
-separately, then select that archive's native library using `JOINTS_LIB` or
-`JOINTS_LIB_DIR`. The bindings do not download a native library for you.
+joints builds on decades of parsing, automata, and succinct-data-structure
+research. We owe the most to:
 
-The [release workflow](.github/workflows/release.yml) builds all channels,
-tests actual installed packages with the matching native library, and checks
-versions, notes, main ancestry, and CI before publication. Published registry
-artifacts are checked again before the GitHub release is finalized. A manual
-workflow run builds and verifies without publishing. See the
-[release notes](CHANGELOG.md) for the scope of 0.1.0.
-
-Report bugs through this repository's issues, including the grammar pin,
-source bytes, command or API call, and confidence or error evidence. Report
-vulnerabilities through a private repository security advisory.
+- **Tree-sitter & Lezer**: Tree-sitter's `grammar.json` IR, `.scm` query
+  notation, and GLR conflict model (and `ast-grep`'s measurement that 98.898%
+  of GLR stack nodes have a single predecessor); Lezer's flat tree buffer,
+  opt-in GLR, and external-tokenizer context hashes.
+- **Algebraic & incremental parsing**: Ghezzi & Mandrioli (TOPLAS 1979) on
+  bidirectional incremental parsing; Wagner & Graham's 1998 incremental parsing
+  thesis; Fischer (1975) and Mickunas & Schell (1978) on parallel LR
+  stack-effect composition; DeRemer & Pennello LALR(1) lookaheads; Sijm (2021)
+  on incremental GLR; and Yedidia & Chong's GPeg (SLE 2021) on logarithmic
+  incremental parsing over grammar-as-data bytecode.
+- **Data-parallel scanning & table compression**: Mytkowicz, Musuvathi &
+  Schulte (ASPLOS 2014) on data-parallel FSMs via gather/shuffle; Ladner &
+  Fischer (1980) and Hillis & Steele (1986) parallel prefix scans; Langdale &
+  Lemire (`simdjson`, VLDB 2019) and Cameron et al. (Parabix) on vectorized
+  structural indexing; Paige–Tarjan / Hopcroft partition refinement, Daciuk
+  minimal DAFSAs, and `irregex`'s symbolic minterm alphabets.
+- **Succinct trees, recovery & data-dependent scanners**: Sadakane & Navarro's
+  range min-max succinct trees (SODA 2010); Hutchison's Squirrel (2026) and
+  Pika (2020) error-recovery axioms; Afroozeh & Izmaylova's Iguana (CC 2016)
+  and Jim, Mandelbaum & Walker (POPL 2010) on data-dependent grammars; and
+  ANTLR's serialized ATN lessons on 32-bit tables and out-of-band binary files.
 
 joints is part of The Billy Company's family built on
 [irregex](https://github.com/The-Billy-Company/irregex), alongside
 [gist](https://github.com/The-Billy-Company/gist),
 [relate](https://github.com/The-Billy-Company/relate), and
-[blast](https://github.com/The-Billy-Company/blast). Each has its own tracker.
+[blast](https://github.com/The-Billy-Company/blast). See
+[`research/LANDSCAPE.md`](research/LANDSCAPE.md) and [`NOTICE`](NOTICE) for
+full citations and provenance.
 
-Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+## License
+
+Apache-2.0; see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
