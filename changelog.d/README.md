@@ -1,26 +1,27 @@
 # Changelog fragments
 
-One file per change, written when the change lands rather than when the release
-does. The sibling packages (`irregex`, `gist`, `relate`, `blast`) all keep their
-history this way and a release action folds the directory into `CHANGELOG.md`,
-so the shape here is theirs.
+One file per change, written when the change lands rather than at release time.
+[`towncrier.toml`](../towncrier.toml) folds these fragments into
+[`CHANGELOG.md`](../CHANGELOG.md) on release, matching the convention across
+`irregex`, `gist`, `relate`, and `blast`.
+
+## Filename
 
 ```text
 +<a-sentence-in-kebab-case>.<type>.md
 ```
 
-`type` is one of `added`, `changed`, `deprecated`, `removed`, `fixed`,
-`security`. The stem is the headline read as a sentence, lowercase, hyphens for
-spaces, no punctuation.
+- **Stem**: a lowercase sentence with hyphens for spaces and no punctuation.
+- **Type**: one of `note`, `added`, `changed`, `deprecated`, `removed`,
+  `fixed`, or `security`.
 
-The body is prose, not a bullet. Say what was wrong, say what the rule is now,
-and give the numbers you measured with the date or the run they came from. A
-fragment that only names the file it touched is a `git log` entry with extra
-steps; the reason these are worth writing is that they are the only place the
-*argument* for a change survives after the diff has been read once.
+## Writing a fragment
 
-Two habits worth copying from the siblings. Write down what the change costs and
-where it goes the wrong way, in the same paragraph as the win, because an
-average that hides its worst row is not a measurement. And when the bug lasted
-because an instrument lied, say which instrument and what it said - that is
-usually the more valuable half, and it is the half nobody else can reconstruct.
+Write prose, not a bullet list. State what was wrong, what the rule is now, and
+the measured numbers with the run or date they came from. A fragment that only
+names touched files duplicates `git log`; this directory is where the *argument*
+for a change survives.
+
+Include what the change costs — and where it regresses — in the same paragraph
+as the win. When a bug lasted because an instrument lied, name the instrument
+and what it reported; that is usually the hardest detail to reconstruct later.
